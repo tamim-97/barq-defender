@@ -12,7 +12,7 @@
 <p align="center" dir="rtl">التحميل مجاني وبدون مفتاح. يشتغل على ويندوز 10 و11 (64 بت).</p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/barq-defender/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-defender?label=version&color=22c55e" alt="آخر نسخة"></a>
+<a href="https://github.com/tamim-97/barq-defender/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-defender?label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=22c55e&logo=github" alt="آخر نسخة"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-22c55e" alt="ويندوز 10 و11">
 <img src="https://img.shields.io/badge/license-free-22c55e" alt="مجاني">
 </p>
